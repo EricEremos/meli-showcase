@@ -1,62 +1,43 @@
-<p align="center"><strong>MELI</strong></p>
+<a href="assets/meli-film-20261203.mp4"><img src="assets/meli-hero-20261203.png" width="100%" alt="MELI. Know what's next. A clearer next step for every class. Beside the headline, a phone shows a student's home: Thursday, December 3, the next assignment, Quiz · Unit 1 Vocabulary, due Monday, and the activities, checkpoint and practice up next."></a>
 
-<h1 align="center">Bring the course into view.</h1>
+<p align="center"><b>A course workspace for HKUST's Center for Language Education.<br>Students see their next step; instructors see who needs them and every class at a glance.</b></p>
 
-<p align="center">Course materials, practice and progress in one teaching workspace.</p>
+<p align="center"><a href="assets/meli-film-20261203.mp4">▶ Watch the 21-second film</a> · <a href="assets/meli-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/meli-poster-20261203.png">Poster</a> · <a href="#my-work-with-the-team">My contribution</a> · <a href="https://cle-meli.hkust.edu.hk">Institutional sign-in</a></p>
 
-<p align="center"><a href="#from-the-course-to-the-next-task">Explore the experience</a> · <a href="https://cle-meli.hkust.edu.hk">Institutional sign-in</a> · <a href="#my-work-with-the-team">My contribution</a></p>
+<p align="center"><a href="assets/meli-film-20261203.mp4"><img src="assets/meli-teaser-20261203.gif" width="100%" alt="Six seconds of the film: a student's home on a phone with the next assignment ringed in honey, then a practice set, Tones and Pinyin, in the browser."></a></p>
 
-<p align="center"><a href="assets/meli-promo-20261024.mp4"><img src="assets/meli-promo-20261024.gif" alt="MELI film, one teacher's week: a late Sunday with 113 students, 4 courses and a pile of sticky notes, then Monday in MELI with the real demo-data dashboard, the class briefing that flags a student who needs a nudge, the syllabus, a quiz reviewed and published, and the student's own next assignment." width="100%"></a></p>
+## Start with what's next
 
-<p align="center"><sub>Team project with institutional access. Animated product screenshots: a demo-data preview plus the production syllabus editor. Leila Haddad is a demo student, not a real person, and the teacher in the opening is a generated campaign photo. Nothing was changed or saved; the screens show reviewing and publishing, not question generation.</sub><br><a href="assets/meli-promo-20261024.mp4">Watch the full film</a> · <a href="assets/meli-promo-20261024-poster.png">Still frame</a> · <a href="assets/meli-promo-20261024-manifest.json">Capture details</a></p>
+<img src="assets/meli-feature-1-20261203.png" width="100%" alt="Start with what's next. The student home in a browser: the next assignment card with its due date and a Resume button, the week's activities, checkpoints and practice listed below, and a This week panel.">
 
-## Give the next lesson a place in the course
+A language class moves between explanations, exercises and feedback. MELI ties them to the course, so a learner always knows where to begin: the next task, when it is due, and what follows it this week.
 
-A language class moves between explanations, exercises and feedback. MELI connects those pieces to a course structure, so a teacher can organise the next activity and a learner can see where to begin.
+## Practise freely
 
-### Start with the whole term
+<img src="assets/meli-feature-2-20261203.png" width="100%" alt="Practise freely. A practice set, Practice · Tones and Pinyin, described as low-stakes retrieval practice that counts nothing toward the grade, and its first question with four choices.">
 
-The syllabus workspace groups topics into modules and connects them to teaching weeks and assessment milestones. The plan makes the relationship between today's activity and the wider course visible.
+Practice sets give low-stakes retrieval practice, such as the first unit's tones and pinyin. Nothing in them counts toward the grade, so trying again costs nothing.
 
-<details>
-<summary>Inspect the syllabus-planning screen</summary>
+## Teach from one place
 
-<p align="center"><img src="assets/syllabus-planning.png" alt="The production MELI syllabus editor, showing bilingual topic titles grouped into modules with teaching weeks." width="650"></p>
+<img src="assets/meli-feature-3-20261203.png" width="100%" alt="Teach from one place. The instructor home: Needs you, one join request with a Review button, and two courses; below it, a course overview with tabs for students, sessions, assignments, materials, checkpoints and reports, and an AI class briefing that waits for enough work.">
 
-Captured on 23 October 2026. This crop isolates the planning panel and excludes student identities and assessment data. The syllabus was inspected without changing or saving it.
-
-</details>
-
-<p align="center"><a href="assets/syllabus-planning.png"><img src="assets/meli-figma-01-final-20261023.png" alt="MELI campaign card framing the original syllabus editor: bilingual course topics, modules and teaching weeks. Select it to inspect the unframed capture." width="100%"></a></p>
-
-## From the course to the next task
-
-<p align="center"><a href="assets/course-checkpoints.jpg"><img src="assets/course-checkpoints.jpg" alt="MELI course-workspace capture showing course organisation and topic checkpoints, with student identities and individual records excluded." width="100%"></a></p>
-
-**Prepare the course.** Organise topics and learning materials around what needs to be taught.
-
-**Move into practice.** Give the learner activities and topic checkpoints within that structure.
-
-**Return to progress.** Review what has been covered and decide what needs attention next.
-
-AI supports these teaching workflows within the course. The teacher's purpose and review guide what the system is meant to help with.
+Instructors open on what needs them, such as a join request, then move into each course's students, sessions, assignments, materials, checkpoints and reports. An AI class briefing appears once students have joined and work has come in; the teacher's review stays in charge of what it is for.
 
 ## My work with the team
 
-MELI is a team project. My contributions include learning workflows, assessment materials, analysis and university sign-in integration.
-
-The work connects educational requirements with the interface and the system behind it: how a topic is organised, how an activity fits the course and how people reach the workspace. Those connections are part of building a teaching tool that has to make sense beyond a single screen.
+MELI is a team project. My contributions include learning workflows, interface design, assessment materials, analysis, backend integration, testing and university sign-in integration. The work connects educational requirements with the interface and the system behind it: how a topic is organised, how an activity fits the course and how people reach the workspace.
 
 [Explore the project organisation](https://github.com/Meliedu) · [Read my contribution notes](https://github.com/EricEremos/EricEremos/blob/main/work/README.md#meli)
 
 ## Access and project status
 
-MELI is an institutional course platform; access to the live workspace requires sign-in. This public showcase presents the course-platform work, while the implementation, authenticated services and student records remain private.
+MELI is an institutional course platform; access to the live workspace requires HKUST sign-in. This public showcase presents the course-platform work, while the implementation, authenticated services and student records remain private.
 
 <details>
-<summary>About the captures</summary>
+<summary>About the film and the pictures</summary>
 
-The planning interface was captured from production on 23 October 2026. The course-workspace capture is dated 21 October 2026. Student identities and individual records are excluded from both. The hero campaign was curated in Figma around the original planning interface; select it to view the original crop.
+Every screen on this page is MELI's own interface from its newest code (2 December 2026), run on this Mac against a separate local database filled only with the project's demo seed: a demo course and fictional demo accounts (Dr. Wei Chen, Aidan Lam). No production system, real course record or student data was used. Some views are cropped to their content. The film adds the paper ground, the type, browser and phone frames, a cursor and honey rings; its sound is synthesized for this film. Rendered 3 December 2026.
 
 This showcase describes my contributions to a team project and does not represent institutional endorsement.
 
@@ -64,4 +45,4 @@ This showcase describes my contributions to a team project and does not represen
 
 ---
 
-[More projects by Hyunjun Kim](https://github.com/EricEremos) · [Get in touch](https://www.linkedin.com/in/ericmos/)
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)

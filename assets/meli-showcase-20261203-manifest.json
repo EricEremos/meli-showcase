@@ -1,0 +1,46 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "MELI frontend+backend at meli-dash bae914be (2 Dec 2026) run locally against a throwaway Postgres with the project's demo seed only",
+ "files": {
+  "meli-feature-1-20261203.png": {
+   "bytes": 256625,
+   "sha256": "d56513a7b90f6be22322a53163aa3844420b50cda80ef6e78a587c2de8af1b85"
+  },
+  "meli-feature-2-20261203.png": {
+   "bytes": 264063,
+   "sha256": "b90ce2aecb0d6d9d11f2589038d615adaa95e4e2fc3b48e2b75cdefed0d814b2"
+  },
+  "meli-feature-3-20261203.png": {
+   "bytes": 300752,
+   "sha256": "de357ecc00d513d79f70594ace8836fbe74fe11ed1521d8c8f32d9b38418ad95"
+  },
+  "meli-film-20261203-9x16.mp4": {
+   "bytes": 8158585,
+   "sha256": "f5dd1328e54dfb934bb6f877d0230c457be8e0a351681bf72bcffab13c249a86"
+  },
+  "meli-film-20261203.mp4": {
+   "bytes": 7928053,
+   "sha256": "3b3243a00f49df8d86ed08377951603de4ee73bd196f983be6faaacbd004811b"
+  },
+  "meli-hero-20261203.png": {
+   "bytes": 186230,
+   "sha256": "fddfe6179914ddddf7838edd288272d6cc32815c5e31d57288e1e6c4184c0d62"
+  },
+  "meli-poster-20261203.png": {
+   "bytes": 294422,
+   "sha256": "cee3d0887fcb3003c7bb6b726a26d6e0a78deb15ac133d213ae44988463b4d32"
+  },
+  "meli-promo-20261024-poster.png": {
+   "bytes": 106771,
+   "sha256": "985e0c1e39411746793f0cb78c594a3449a901a2cc064d9be0cb9d166f4bcd00"
+  },
+  "meli-showcase-20261203-manifest.json": {
+   "bytes": 1455,
+   "sha256": "582dc10ed17099e0332b1be02062dd01515bb848b922abeb39a19781d42764ab"
+  },
+  "meli-teaser-20261203.gif": {
+   "bytes": 3818628,
+   "sha256": "a2853d40a798fc4a8c03e084e0a7c976109dc9624f350c947e1443e365aa8090"
+  }
+ }
+}
