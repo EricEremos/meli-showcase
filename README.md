@@ -26,13 +26,13 @@ Instructors open on what needs them, such as a join request, then move into each
 
 ## My work with the team
 
-MELI is a team project. My contributions include learning workflows, interface design, assessment materials, analysis, backend integration, testing and university sign-in integration. The work connects educational requirements with the interface and the system behind it: how a topic is organised, how an activity fits the course and how people reach the workspace.
+MELI is a team project. My contributions include learning workflows, interface design, assessment materials, analysis, integration and testing. The work connects educational requirements with the interface and the system behind it: how a topic is organised, how an activity fits the course and how people reach the workspace.
 
 [Explore the project organisation](https://github.com/Meliedu) · [Read my contribution notes](https://github.com/EricEremos/EricEremos/blob/main/work/README.md#meli)
 
 ## Access and project status
 
-MELI is an institutional course platform; access to the live workspace requires HKUST sign-in. This public showcase presents the course-platform work, while the implementation, authenticated services and student records remain private.
+MELI is an institutional course platform; access to the live workspace requires HKUST sign-in. Student records stay private.
 
 <details>
 <summary>About the film and the pictures</summary>
